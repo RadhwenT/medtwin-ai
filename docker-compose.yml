@@ -1,0 +1,18 @@
+services:
+  medtwin:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Délais de relance des urgences divisés par 10, pour la démonstration
+      MEDTWIN_DEMO: "1"
+    volumes:
+      - donnees:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  donnees:

@@ -1,0 +1,21 @@
+plugins { id 'com.android.application' }
+
+// Le dossier est dans OneDrive : on compile ailleurs, sinon la synchronisation bloque des fichiers.
+def local = System.getenv('LOCALAPPDATA')
+if (local) layout.buildDirectory = new File(local, 'medtwin-android-build')
+
+android {
+    namespace = 'tn.medtwin.patient'
+    compileSdk = 36
+    defaultConfig {
+        applicationId = 'tn.medtwin.patient'
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 3
+        versionName = '1.2'
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}

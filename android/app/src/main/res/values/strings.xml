@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MedTwin</string>
+    <!-- 10.0.2.2 = le PC, vu depuis l'émulateur Android Studio -->
+    <string name="serveur" translatable="false">http://10.0.2.2:8000</string>
+    <string name="panne_titre">Connexion au serveur impossible</string>
+    <string name="panne_texte">Vérifiez que le serveur MedTwin est lancé. En cas d\'urgence, appelez le 190.</string>
+    <string name="reessayer">Réessayer</string>
+    <string name="adresse">Changer l\'adresse du serveur</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="annuler">Annuler</string>
+    <string name="adresse_invalide">L\'adresse doit commencer par http:// ou https://</string>
+    <string name="pas_de_telephone">Aucune application d\'appel. Composez le 190.</string>
+    <string name="veille">MedTwin veille sur vos messages</string>
+    <string name="canal_veille">Connexion au serveur</string>
+    <string name="canal_urgent">Urgences</string>
+    <string name="canal_important">Alertes et messages</string>
+    <string name="canal_info">Rappels et informations</string>
+    <string name="rapport_en_cours">Téléchargement du rapport…</string>
+    <string name="rapport_envoyer">Envoyer mon rapport</string>
+    <string name="rapport_enregistre">Votre rapport est dans les téléchargements.</string>
+    <string name="rapport_echec">Le rapport n\'a pas pu être téléchargé. Réessayez.</string>
+</resources>

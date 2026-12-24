@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nuit">#0B3B40</color>
+    <color name="alerte">#B03A0A</color>
+    <style name="MedTwin" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/nuit</item>
+        <item name="android:colorAccent">#0B5D5E</item>
+        <item name="android:statusBarColor">@color/nuit</item>
+        <item name="android:navigationBarColor">@color/nuit</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
